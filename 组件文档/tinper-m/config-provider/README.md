@@ -1,0 +1,10 @@
+---
+tags:
+  - TinperM
+  - config-provider组件
+---
+# ConfigProvider 全局配置
+全局化配置组件，目前支持配置切换多语。
+
+## 何时使用
+需要支持国际化时。

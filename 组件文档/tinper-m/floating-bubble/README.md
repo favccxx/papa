@@ -1,0 +1,13 @@
+---
+tags:
+  - TinperM
+  - floating-bubble组件
+---
+# FloatingBubble 浮动气泡
+
+悬浮在页面边缘的可点击气泡。
+
+## 何时使用
+
+适用于为当前页面提供额外功能。
+

@@ -1,0 +1,13 @@
+---
+tags:
+  - TinperM
+  - progress-circle组件
+---
+# ProgressCircle 进度圈
+
+用环形图形表示百分比进度。
+
+## 何时使用
+
+适用于展示任务当前进度。
+

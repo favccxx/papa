@@ -1,0 +1,8 @@
+---
+tags:
+  - TinperMPro
+  - table组件
+---
+# Table 表格
+## 何时使用
+用于呈现大量结构化的数据内容

@@ -1,0 +1,10 @@
+---
+tags:
+  - TinperM
+  - error-message组件
+---
+# ErrorMessage 异常提示
+异常信息提示组件。
+
+## 何时使用
+用于运行失败时展示异常信息。

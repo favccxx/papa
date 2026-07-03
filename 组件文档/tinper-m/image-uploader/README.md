@@ -1,0 +1,12 @@
+---
+tags:
+  - TinperM
+  - image-uploader组件
+---
+# ImageUploader 图片上传
+
+实现上传图片功能
+
+## 何时使用
+
+需要进行图片上传时使用

@@ -1,0 +1,10 @@
+---
+tags:
+  - TinperM
+  - infinite-scroll组件
+---
+# InfiniteScroll 无限滚动
+列表滚动到底部加载更多
+
+## 何时使用
+用户浏览列表，向上滑动到底部时，加载新数据
